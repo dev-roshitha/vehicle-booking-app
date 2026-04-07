@@ -29,7 +29,7 @@ const slides = [
 export default function Hero (){
 
     return (
-    <Swiper spaceBetween={0} slidesPerView={1}>
+    <Swiper spaceBetween={0} slidesPerView={1} loop={true}>
       {slides.map((slide) => (
         <SwiperSlide key={slide.id}>
           <div className="relative h-screen">
